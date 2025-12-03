@@ -1,0 +1,6 @@
+temp*
+*_unsigned.apk
+*.apk.idsig
+*.class
+*.dex
+*.keystore
