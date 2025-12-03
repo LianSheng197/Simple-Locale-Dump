@@ -18,7 +18,7 @@
 sudo apt install openjdk-17-jdk
 ```
 
-2. 下載 command line tools
+2. 下載 command line tools  
 用瀏覽器開[這個頁面](https://developer.android.com/studio)，往下捲到「Command line tools only」（僅限指令列工具）那一段：  
 下載 Linux 版 zip，檔名類似：
 ```
@@ -34,7 +34,7 @@ mv tmp/cmdline-tools latest
 rm -rf tmp
 ```
 
-3. 設定環境變數
+3. 設定環境變數  
 在你的 shell 設定檔加上，例如 `~/.bashrc`：
 ```sh
 export ANDROID_SDK_ROOT="$HOME/Android"
@@ -45,7 +45,7 @@ export PATH="$ANDROID_SDK_ROOT/cmdline-tools/latest/bin:$ANDROID_SDK_ROOT/platfo
 source ~/.bashrc
 ```
 
-4. 用 sdkmanager 安裝必要套件
+4. 用 sdkmanager 安裝必要套件  
 先執行：
 ```sh
 sdkmanager --list
